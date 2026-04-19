@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Application</title>
+    <style>
+        /* Basic reset and styling */
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hello World</h1>
+        <p>Your vanilla HTML/JS environment is ready.</p>
+        <button id="actionBtn">Click Me</button>
+        <p id="display"></p>
+    </div>
+
+    <script>
+        // No imports or build syntax - pure Vanilla JS
+        const button = document.getElementById('actionBtn');
+        const display = document.getElementById('display');
+
+        button.addEventListener('click', function() {
+            display.textContent = 'Button clicked at: ' + new Date().toLocaleTimeString();
+            console.log('Action performed successfully.');
+        });
+    </script>
+</body>
+</html>
